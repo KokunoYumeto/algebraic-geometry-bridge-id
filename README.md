@@ -22,8 +22,10 @@ aset, log konsol), dan memutar ulang backend secara ganda; hasilnya ada di [`qa/
 Kedua volume lengkap. Kurva Aljabar: 30/30 unit, seluruh 693 soal, 122 solusi publik, 101 posisi media, PDF 504 halaman,
 backend 22.752 rekaman. Bundel, Berkas, dan Kohomologi: 30/30 unit, seluruh 495 soal, 25 solusi publik yang tersedia di
 sumber (solusi yang tidak tersedia tidak diciptakan), PDF 380 halaman, backend 21.686 rekaman. Lapisan pendamping
-orisinal (jembatan skema dan kohomologi, latihan penguasaan, masalah integratif, dan tugas akhir) belum ada dalam
-Bahasa Indonesia; edisi bahasa Inggris memuat pendamping orisinal *From Varieties to Schemes*. PDF tidak bertag; HTML
+orisinal (jembatan skema dan kohomologi, latihan penguasaan, masalah integratif, dan tugas akhir) tersedia dalam
+Bahasa Indonesia, *Pendamping Editorial: Varietas ke Skema* (rilis
+[original-bridge-corr1](https://github.com/KokunoYumeto/algebraic-geometry-bridge-id/releases/tag/original-bridge-corr1)),
+dan dalam edisi bahasa Inggris, *From Varieties to Schemes*. PDF tidak bertag; HTML
 adalah permukaan akses utama. Masih mungkin ada kesalahan.
 
 ## Isi
@@ -31,7 +33,10 @@ adalah permukaan akses utama. Masih mungkin ada kesalahan.
 - Rilis [unit-30](https://github.com/KokunoYumeto/algebraic-geometry-bridge-id/releases/tag/unit-30) (Kurva Aljabar lengkap: PDF, HTML, sumber, saksi sumber),
   [bgk-unit-30](https://github.com/KokunoYumeto/algebraic-geometry-bridge-id/releases/tag/bgk-unit-30) (Bundel, Berkas, dan Kohomologi lengkap: PDF, HTML, sumber, backend), dan
   [en-v1.0.0](https://github.com/KokunoYumeto/algebraic-geometry-bridge-id/releases/tag/en-v1.0.0) (edisi bahasa Inggris: kedua volume, pendamping *From Varieties to Schemes*, sumber,
-  backend); checkpoint yang lebih awal tetap tersedia di [rilis GitHub](https://github.com/KokunoYumeto/algebraic-geometry-bridge-id/releases).
+  backend); koreksi 1 kedua volume ada di rilis
+  [unit-30-corr1](https://github.com/KokunoYumeto/algebraic-geometry-bridge-id/releases/tag/unit-30-corr1) dan
+  [bgk-unit-30-corr1](https://github.com/KokunoYumeto/algebraic-geometry-bridge-id/releases/tag/bgk-unit-30-corr1);
+  checkpoint yang lebih awal tetap tersedia di [rilis GitHub](https://github.com/KokunoYumeto/algebraic-geometry-bridge-id/releases).
 - `build/reader-id/` dan `build/reader-bgk-id/`: pembaca HTML mandiri dan PDF A4 kedua volume; `docs/`: situs Pages.
 - `authority/`, `backend/`, `qa/`, `00_control/`, `scripts/`, `source/`: sumber yang dibekukan, backend, pemeriksaan,
   kontrol, skrip, dan sumber terjemahan.
@@ -72,5 +77,7 @@ Setelah setiap penyegaran `docs/**/*.html`, jalankan gerbang navigasi
 ## Lisensi
 
 Teks sumber dan terjemahannya tersedia menurut CC BY-SA 4.0. Saksi PDF resmi Unit 24–30 mempertahankan pemberitahuan
-CC BY-SA 4.0 dan CC BY-SA 2.0 Germany; media pihak ketiga mempertahankan pencipta, sumber, dan lisensinya masing-masing;
-skrip berlisensi MIT. Lihat [LICENSE.md](LICENSE.md).
+CC BY-SA 4.0 dan CC BY-SA 2.0 Germany; media pihak ketiga mempertahankan pencipta, sumber, dan lisensinya masing-masing.
+Pendamping orisinal: teks kami sendiri (pendahuluan, jembatan, masalah integratif, dan tugas akhir) didedikasikan
+ke domain publik dengan CC0 1.0; bagian latihan penguasaan, yang memuat soal-soal Brenner dalam terjemahan, tetap
+CC BY-SA 4.0. Skrip dibuat oleh AI dan didedikasikan ke domain publik dengan CC0 1.0. Lihat [LICENSE.md](LICENSE.md).
