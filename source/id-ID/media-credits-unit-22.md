@@ -25,5 +25,5 @@ Kedua PDF resmi memuat boilerplate internal CC BY-SA 3.0, sedangkan catatan
 kursus dan Commons terkini yang dibekukan mengidentifikasikan keduanya sebagai
 komponen CC BY-SA 4.0. Edisi mempertahankan perbedaan itu sebagai provenans.
 Teks terjemahan tetap berada di bawah CC BY-SA 4.0. Penerjemahan, pemeriksaan,
-dan produksi edisi dibantu oleh **OpenAI Codex gpt-5.6-sol, Ultra.**
+dan produksi edisi dikerjakan oleh **OpenAI Codex gpt-5.6-sol, Ultra.**
 

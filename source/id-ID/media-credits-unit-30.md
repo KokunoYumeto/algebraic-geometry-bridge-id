@@ -33,4 +33,4 @@ rute CC BY-SA 4.0. Edisi Bahasa Indonesia ini merupakan turunan independen
 dan tidak menyiratkan dukungan atau afiliasi resmi. Kontributor revisi beku
 halaman akar Kuliah 30, Lembar Kerja 30, dan solusi publik dicatat sebagai
 provenans revisi, bukan pengganti kredit kepengarangan Holger Brenner.
-Penerjemahan, pemeriksaan, dan produksi edisi dibantu oleh **OpenAI Codex gpt-5.6-sol, Ultra.**
+Penerjemahan, pemeriksaan, dan produksi edisi dikerjakan oleh **OpenAI Codex gpt-5.6-sol, Ultra.**

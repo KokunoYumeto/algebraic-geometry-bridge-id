@@ -22,7 +22,7 @@ lama, *Algebraische Kurven (Osnabrück 2012)*. Unit-unit tersebut bukan
 lanjutan resmi edisi 2025-2026, dan kedua mata kuliah tidak diperlakukan
 sebagai satu edisi sumber.
 
-Penerjemahan, pemeriksaan, dan produksi edisi dibantu oleh alat berikut:
+Penerjemahan, pemeriksaan, dan produksi edisi dikerjakan oleh alat berikut:
 **OpenAI Codex gpt-5.6-sol, Ultra.** Pekerjaan dilakukan atas arahan pengguna.
 Edisi ini bukan terbitan resmi Universitas Osnabrück, Holger Brenner,
 Wikiversity, OpenAI, atau Wikimedia Foundation, dan tidak menyiratkan dukungan

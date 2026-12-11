@@ -25,5 +25,5 @@ salinan semantik terkini atau sebagai posisi media pembaca.
 
 Teks terjemahan tetap berada di bawah CC BY-SA 4.0 sesuai rute sumber
 semantik; komponen lain mempertahankan haknya masing-masing. Penerjemahan,
-pemeriksaan, dan produksi edisi dibantu oleh
+pemeriksaan, dan produksi edisi dikerjakan oleh
 **OpenAI Codex gpt-5.6-sol, Ultra.**

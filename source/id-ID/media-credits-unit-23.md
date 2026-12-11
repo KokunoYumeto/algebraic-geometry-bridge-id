@@ -17,4 +17,4 @@ tidak menghitungnya sebagai posisi media pembaca.
 
 Teks terjemahan tetap berada di bawah CC BY-SA 4.0; tidak ada klaim lisensi
 payung atas himpunan campuran. Penerjemahan, pemeriksaan, dan produksi edisi
-dibantu oleh **OpenAI Codex gpt-5.6-sol, Ultra.**
+dikerjakan oleh **OpenAI Codex gpt-5.6-sol, Ultra.**

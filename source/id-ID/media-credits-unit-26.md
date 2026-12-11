@@ -33,7 +33,7 @@ Teks semantik hulu karya Holger Brenner dan terjemahan turunannya mengikuti
 rute CC BY-SA 4.0; komponen gambar mempertahankan CC BY-SA 3.0. Edisi Bahasa
 Indonesia ini merupakan turunan independen dan tidak menyiratkan dukungan
 atau afiliasi resmi dari penulis maupun Wikiversity. Penerjemahan,
-pemeriksaan, dan produksi edisi dibantu oleh
+pemeriksaan, dan produksi edisi dikerjakan oleh
 **OpenAI Codex gpt-5.6-sol, Ultra.**
 
 Kontributor revisi beku halaman akar Kuliah 26 dan Lembar Kerja 26 tercatat

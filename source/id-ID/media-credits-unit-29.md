@@ -40,5 +40,5 @@ rute CC BY-SA 4.0. Edisi Bahasa Indonesia ini merupakan turunan independen
 dan tidak menyiratkan dukungan atau afiliasi resmi. Kontributor revisi beku
 halaman akar lembar kerja dan kedua solusi publik tercatat sebagai Arbota;
 itu adalah provenans revisi, bukan pengganti kredit kepengarangan Holger
-Brenner. Penerjemahan, pemeriksaan, dan produksi edisi dibantu oleh
+Brenner. Penerjemahan, pemeriksaan, dan produksi edisi dikerjakan oleh
 **OpenAI Codex gpt-5.6-sol, Ultra.**

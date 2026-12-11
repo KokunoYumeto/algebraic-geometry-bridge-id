@@ -60,5 +60,5 @@ dan tidak menyiratkan dukungan atau afiliasi resmi. Kontributor revisi beku
 halaman akar kuliah dan lembar kerja tercatat sebagai Arbota; itu adalah
 provenans revisi, bukan pengganti kredit kepengarangan Holger Brenner.
 Kontributor revisi beku solusi publik Soal 28.10 tercatat sebagai
-Bocardodarapti. Penerjemahan, pemeriksaan, dan produksi edisi dibantu oleh
+Bocardodarapti. Penerjemahan, pemeriksaan, dan produksi edisi dikerjakan oleh
 **OpenAI Codex gpt-5.6-sol, Ultra.**

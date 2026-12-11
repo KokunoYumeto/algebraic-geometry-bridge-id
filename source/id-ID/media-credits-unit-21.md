@@ -12,5 +12,5 @@ keduanya sebagai komponen CC BY-SA 4.0. Edisi mengikat catatan komponen
 terkini tersebut, mempertahankan pernyataan internal PDF sebagai provenans,
 dan tidak memperlakukan PDF sebagai salinan semantik terkini. Teks
 terjemahan tetap berada di bawah CC BY-SA 4.0; tidak ada klaim lisensi payung
-atas himpunan campuran. Penerjemahan, pemeriksaan, dan produksi edisi dibantu
+atas himpunan campuran. Penerjemahan, pemeriksaan, dan produksi edisi dikerjakan
 oleh **OpenAI Codex gpt-5.6-sol, Ultra.**
